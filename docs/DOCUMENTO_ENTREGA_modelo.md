@@ -1,5 +1,5 @@
 # Documento de Entrega — Fábrica de Software (20262)
-- **Projeto:** TaskFlow AI — **Turma:** ____
+- **Projeto:** TaskFlow AI — **Turma:** 8NA
 - **Integrantes (nomes completos):**
   - Italo Waldecy Pereira dos Santos — 01711819
   - Hugo Duarte Dias — 01635828
