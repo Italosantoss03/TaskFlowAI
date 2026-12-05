@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TaskFlow AI</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<header>
+  <h1>TaskFlow <span>AI</span></h1>
+  <p>Gerenciador de tarefas com classificação por IA e distribuição por computação quântica (QAOA)</p>
+</header>
+
+<main>
+  <section class="card">
+    <h2>Nova tarefa</h2>
+    <input id="title" placeholder="Título (ex.: Corrigir bug grave no login)">
+    <textarea id="desc" placeholder="Descrição (opcional)"></textarea>
+    <div class="row">
+      <button id="btn-classify" class="secondary">🤖 Sugerir com IA</button>
+      <select id="priority"><option value="">prioridade (auto)</option><option>alta</option><option>media</option><option>baixa</option></select>
+      <select id="category"><option value="">categoria (auto)</option><option>backend</option><option>frontend</option><option>banco</option><option>devops</option><option>docs</option></select>
+      <input id="hours" type="number" min="0.5" step="0.5" placeholder="horas (auto)">
+    </div>
+    <p id="ai-box" class="hint"></p>
+    <button id="btn-add">Adicionar tarefa</button>
+  </section>
+
+  <section class="card">
+    <h2>Equipe</h2>
+    <div class="row"><input id="member" placeholder="Nome do membro"><button id="btn-member">Adicionar</button></div>
+    <ul id="members"></ul>
+    <button id="btn-opt" class="quantum">⚛️ Distribuir tarefas (QAOA)</button>
+    <pre id="opt-box" class="hint"></pre>
+  </section>
+
+  <section class="card wide">
+    <h2>Tarefas</h2>
+    <table>
+      <thead><tr><th>#</th><th>Título</th><th>Categoria</th><th>Prioridade</th><th>Horas</th><th>Responsável</th><th>Status</th><th></th></tr></thead>
+      <tbody id="tasks"></tbody>
+    </table>
+  </section>
+</main>
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

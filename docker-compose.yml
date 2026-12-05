@@ -1,0 +1,9 @@
+services:
+  taskflow:
+    build: .
+    ports:
+      - "5000:5000"
+    volumes:
+      - taskflow-data:/data
+volumes:
+  taskflow-data:
