@@ -29,6 +29,10 @@ python run.py                   # http://localhost:5000
 ```bash
 docker compose up --build       # http://localhost:5000
 ```
+### Dados de exemplo (demonstração)
+```bash
+python scripts/seed_demo.py --reset   # 5 membros + 12 tarefas classificadas pela IA
+```
 ### Testes
 ```bash
 python -m pytest -q

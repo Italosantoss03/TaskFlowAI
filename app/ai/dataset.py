@@ -150,5 +150,17 @@ _CATEGORY["docs"] += [
     "descrever as tecnologias usadas na documentacao", "atualizar manual tecnico com novas funcionalidades",
 ]
 
+_PRIORITY["alta"] += ["bug grave no login dos usuarios", "erro grave impede o acesso ao sistema",
+    "problema critico precisa ser resolvido hoje", "sistema caiu e usuarios sem acesso urgente"]
+_PRIORITY["media"] += ["modelar tabelas do banco de dados", "escrever manual do usuario do sistema",
+    "documentar a arquitetura do projeto", "implementar grafico no dashboard", "criar tela de login responsiva",
+    "configurar docker compose do projeto", "otimizar consulta sql com indice"]
+_PRIORITY["baixa"] += ["corrigir erro de digitacao no rodape", "ajustar erro de ortografia no texto da pagina",
+    "pequeno ajuste visual sem urgencia", "corrigir texto do rodape da pagina"]
+_CATEGORY["frontend"] += ["corrigir erro de digitacao no rodape da pagina", "ajustar texto do cabecalho da interface",
+    "corrigir erro de digitacao no texto da tela"]
+_CATEGORY["backend"] += ["corrigir bug grave no login da api", "bug no login impede autenticacao do usuario",
+    "corrigir erro de autenticacao no servidor"]
+
 PRIORITY_DATA = [(t, k) for k, v in _PRIORITY.items() for t in v]
 CATEGORY_DATA = [(t, k) for k, v in _CATEGORY.items() for t in v]
