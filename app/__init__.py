@@ -23,4 +23,7 @@ def create_app(config: dict | None = None) -> Flask:
     app.register_blueprint(bp)
     with app.app_context():
         db.create_all()
+        if os.environ.get("SEED_DEMO") == "1":
+            from .demo_data import seed_if_empty
+            seed_if_empty()  # só insere se o banco estiver vazio
     return app
