@@ -1,8 +1,13 @@
 # Documento de Entrega — Fábrica de Software (20262)
 - **Projeto:** TaskFlow AI — **Turma:** ____
-- **Integrantes (nomes completos):** ____
+- **Integrantes (nomes completos):**
+  - Italo Waldecy Pereira dos Santos — 01711819
+  - Hugo Duarte Dias — 01635828
+  - Caio Gomes Ferrão D'ávila — 01600639
+  - Helio Gomes Cunha — 01599651
+  - Caetano Mesquita — 01619888
 - **Descrição:** gerenciador de tarefas com IA (classificação) e QAOA (distribuição de carga).
-- **Repositório GitHub:** ____
+- **Repositório GitHub:** https://github.com/Italosantoss03/TaskFlowAI
 - **Documentos finais:** pasta `docs/` do repositório
 - **Vídeo horizontal (YouTube, até 10 min):** ____
 - **Vídeo vertical (Instagram, marcando @pryscillabgoncalves e @antenorparnaiba):** ____

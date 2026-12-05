@@ -5,7 +5,11 @@ Gerenciador de tarefas para equipes de desenvolvimento, com **IA** (classificaç
 Projeto da disciplina **Fábrica de Software** integrada a **Tópicos Avançados**.
 
 ## Equipe
-- _Preencher: nomes completos dos integrantes, turma e projeto_
+- Italo Waldecy Pereira dos Santos — 01711819
+- Hugo Duarte Dias — 01635828
+- Caio Gomes Ferrão D'ávila — 01600639
+- Helio Gomes Cunha — 01599651
+- Caetano Mesquita — 01619888
 
 ## Funcionalidades
 - CRUD de tarefas e membros (API REST + interface web)
