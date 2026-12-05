@@ -19,7 +19,7 @@ membros = [("Italo Waldecy Pereira dos Santos", "01711819"), ("Hugo Duarte Dias"
 st = getSampleStyleSheet()
 H, B = st["Heading2"], st["BodyText"]
 out = Path(__file__).with_name("Documento_Entrega.pdf")
-doc = SimpleDocTemplate(str(out), pagesize=A4, leftMargin=2*cm, rightMargin=2*cm, topMargin=1.4*cm, bottomMargin=1.4*cm,
+doc = SimpleDocTemplate(str(out), pagesize=A4, leftMargin=2*cm, rightMargin=2*cm, topMargin=1.0*cm, bottomMargin=1.0*cm,
                         title="Entrega Final - Fábrica de Software", author="Equipe TaskFlow AI")
 p = lambda t, s=B: Paragraph(t, s)
 tbl = Table([["Nome completo", "Matrícula"]] + [list(m) for m in membros], colWidths=[11*cm, 5*cm])
