@@ -16,5 +16,4 @@ with app.app_context():
     elif Member.query.count() or Task.query.count():
         sys.exit("O banco já tem dados. Use --reset para recomeçar.")
     seed(log=print)
-    print(f"
-{len(MEMBROS)} membros e {len(TAREFAS)} tarefas criados. Rode: python run.py")
+    print(f"\n{len(MEMBROS)} membros e {len(TAREFAS)} tarefas criados. Rode: python run.py")
